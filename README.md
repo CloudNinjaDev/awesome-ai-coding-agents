@@ -43,6 +43,7 @@ Every entry is an active, non-archived project with a short note on **when to us
 - [OpenHands](https://github.com/OpenHands/OpenHands) - Open platform for AI software engineers that runs in sandboxes, in the cloud or locally.
 - [SWE-agent](https://github.com/SWE-agent/SWE-agent) - Takes a GitHub issue and tries to fix it automatically. Research-grade and hackable.
 - [Claude Code Action](https://github.com/anthropics/claude-code-action) - Runs Claude Code in GitHub Actions to answer `@claude` mentions, review PRs and implement issues.
+- [Orkas](https://github.com/Orkas-AI/Orkas) - Use the built-in ProductDeveloper when a bug report, the resulting code changes and test results need to stay with the same desktop project context.
 
 ## Model Context Protocol (MCP)
 
