@@ -109,6 +109,7 @@ Every entry is an active, non-archived project with a short note on **when to us
 ## Guardrails for Agents
 
 - [IaC Guardrails for AI Agents](https://github.com/CloudNinjaDev/iac-guardrails-for-ai-agents) - Drop-in `AGENTS.md` rules, pre-commit hooks and CI that block insecure Terraform from AI agents before merge.
+- [Soloknuckle](https://github.com/z99wE/soloknuckle) - Local CLI and MCP server that scans staged diffs for leaked secrets, risky patterns, and missing quality gates. Use it as a pre-commit or CI guardrail on AI-generated changes before push.
 
 ## Other Awesome Lists
 
