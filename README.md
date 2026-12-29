@@ -81,6 +81,7 @@ Every entry is an active, non-archived project with a short note on **when to us
 
 - [Spec Kit](https://github.com/github/spec-kit) - GitHub's toolkit for spec-driven development with coding agents.
 - [Task Master](https://github.com/eyaltoledano/claude-task-master) - Breaks a PRD down into tasks that an agent can work through.
+- [Cellular Mode](https://github.com/tmulab/cellular-mode) - Use bounded task contracts, recorded Markdown state, and verification gates to pause and resume agent-assisted software development.
 
 ## Web, Browser & Document Tools
 
