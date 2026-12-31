@@ -76,6 +76,7 @@ Every entry is an active, non-archived project with a short note on **when to us
 
 - [Repomix](https://github.com/yamadashy/repomix) - Packs a whole repo into one AI-friendly file, with token counts and secret scanning.
 - [code2prompt](https://github.com/mufeedvh/code2prompt) - Turns a codebase into a single prompt with a source tree and templates.
+- [DiffCarry](https://github.com/xyirabbitcc/ai-agent-handoff) - Packs user requests and Git changes into a handoff and checks for missing instructions when switching coding agents.
 
 ## Spec-Driven & Task Planning
 
