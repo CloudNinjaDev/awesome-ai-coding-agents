@@ -113,6 +113,7 @@ Every entry is an active, non-archived project with a short note on **when to us
 ## Other Awesome Lists
 
 - [awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code) - Claude Code commands, hooks, workflows and tools.
+- [awesome-local-coding-agents](https://github.com/andreglegg/awesome-local-coding-agents) - Use this catalog to compare documented local backend support and find a benchmark methodology for small-model terminal coding agents.
 - [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) - Large directory of MCP servers.
 
 ## Contributing
